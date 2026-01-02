@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "289857891939",
+    "project_id": "educourse-becce",
+    "storage_bucket": "educourse-becce.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:289857891939:android:ff0fb5edc1b69c3e659256",
+        "android_client_info": {
+          "package_name": "com.example.educourse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "GEMINI_API_KEY_REDACTED"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
